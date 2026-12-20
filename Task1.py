@@ -47,15 +47,17 @@ JP_SALES = 8
 GLOBAL_SALES = 9
 
 # write your code here
-total_games = len(video_game_sales)
-print(total_games)
-
 def sum_of_column_values(column) :
     tot = 0
     for i in range(total_games):
         tot = tot +  video_game_sales[i][column]
     return tot
 
+total_games = len(video_game_sales)
+print(f"Total number of games: {total_games}")
+
 tot_global_sales = sum_of_column_values(GLOBAL_SALES)
-avg_global_sales = tot_global_sales/total_games
-print(avg_global_sales)
+avg_global_sales = tot_global_sales / total_games
+print(f"The average global sales across all 20 games: {avg_global_sales}")
+
+print(video_game_sales[0][GLOBAL_SALES]/tot_global_sales*100)
