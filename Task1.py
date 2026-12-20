@@ -50,4 +50,12 @@ GLOBAL_SALES = 9
 total_games = len(video_game_sales)
 print(total_games)
 
-avg_global_sales =
+def sum_of_column_values(column) :
+    tot = 0
+    for i in range(total_games):
+        tot = tot +  video_game_sales[i][column]
+    return tot
+
+tot_global_sales = sum_of_column_values(GLOBAL_SALES)
+avg_global_sales = tot_global_sales/total_games
+print(avg_global_sales)
