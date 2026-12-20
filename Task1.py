@@ -60,4 +60,6 @@ tot_global_sales = sum_of_column_values(GLOBAL_SALES)
 avg_global_sales = tot_global_sales / total_games
 print(f"The average global sales across all 20 games: {avg_global_sales}")
 
-print(video_game_sales[0][GLOBAL_SALES]/tot_global_sales*100)
+top_game_share = video_game_sales[0][GLOBAL_SALES]/tot_global_sales * 100
+
+print(f"The top game share(%): {top_game_share:.2f}") #{top_game_share:.2%}
