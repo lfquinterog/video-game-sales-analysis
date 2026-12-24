@@ -1,4 +1,12 @@
-# Dataset
+# Video Game Sales Analysis
+
+## Description
+Comprehensive analysis of video games sales on real-world dataset that contains information about the best-selling video games of all time.
+
+## Data Source
+Some of the best-selling video games of all time. Adapted from VGChartz (public domain estimates).
+
+## Dataset
 The dataset contains information about some of the best-selling video games of all time. The data is provided as a Python list of lists in the precode of each task.
 
 Each inner list represents one game and contains the following fields:
